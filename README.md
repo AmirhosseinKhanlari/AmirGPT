@@ -1,6 +1,6 @@
 # AmirGPT
 
-> Course project for **Big Data** (Fall 2026).
+> Course project for **Big Data** (Fall 2026), trained on the Stony Brook AI cluster (8× V100). Final version, December 2026.
 
 **Live demo: https://amirhosseinkhanlari.github.io/AmirGPT/** runs AmirGPT Chat and Base entirely in
 your browser (WebGPU; Chrome or Edge on a computer with a GPU works best). The first message downloads
